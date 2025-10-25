@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Cost Calculator</title>
+<body>
+  <!-- Place this where you want the calculator to appear -->
+  <div id="cavendish-calculator"></div>
+
+  <!-- Load the widget file (host this on your server) -->
+ <script src="calculator-widget.js"></script>
+
+  <!-- Initialize the widget -->
+  <script>
+    CavendishCalculator.init({
+      targetId: 'cavendish-calculator',
+      currency: '£'
+    });
+  </script>
+</body>
+</html>
